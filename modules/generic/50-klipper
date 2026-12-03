@@ -18,7 +18,7 @@ source /files/00-config
 ########################################
 
 SRC_DIR="/home/${BASE_USER}/klipper"
-/klippy-env"
+ENV_DIR="/home/${BASE_USER}/klippy-env"
 
 REPO="https://github.com/KalicoCrew/kalico.git"
 
